@@ -20,7 +20,7 @@ This repo includes:
 * Practice projects
 * Experiments with new tools and libraries
 * Machine learning work
-* Completed Leetcode questions listed by number
+* Completed Leetcode and USACO questions listed by number
 
 
 ---
@@ -29,7 +29,7 @@ This repo includes:
 
 This repo is organized into four main folders:
 
-* RohanML:
+* Machine_Learning:
   Contains all Machine Learning learning
 
   RF = Random Forest
@@ -41,6 +41,8 @@ This repo is organized into four main folders:
   All USACO questions that I have completed
 * Neural Networks:
   All code related to neural networks
+* LLM:
+  All code related to language models
 
 ---
 
@@ -48,6 +50,9 @@ This repo is organized into four main folders:
 
 
 * Python
+* Pytorch
+* Conda
+* uv
 * Pandas
 * NumPy
 * Jupyter Notebook
@@ -56,6 +61,7 @@ This repo is organized into four main folders:
 * Random Forest
 * Kaggle Datasets
 * Neural Networks
+* Language Models
 
 ---
 
